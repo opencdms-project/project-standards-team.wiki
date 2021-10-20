@@ -1,0 +1,1 @@
+Page to collect user stories in one place, including attribution of story

@@ -1,0 +1,1 @@
+Requirements for the OpenCDMS data model, linking to the user stories
